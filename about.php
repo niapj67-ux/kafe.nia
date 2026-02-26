@@ -62,7 +62,7 @@ include 'config.php';
                 <div class="border-l-4 border-amber-800 pl-8">
                     <h4 class="font-bold uppercase tracking-widest text-xs mb-2">The Vision</h4>
                     <p class="text-stone-500 italic">"Membangun komunitas pecinta kopi nusantara yang menghargai setiap proses dari tanah hingga ke cangkir."</p>
-                </div>
+                </div> 
             </div>
         </div>
     </section>
